@@ -26,7 +26,7 @@ MO2 默认不会向 Windows 请求深色标题栏，因此标题栏由系统按�
 ## 安装
 
 1. 获取本仓库中的 [`DarkTitleBar.py`](DarkTitleBar.py)。
-2. 将文件复制到 MO2 的 `plugins` 目录，例如 `E:\JIZIYU\plugins\DarkTitleBar.py`。
+2. 将文件复制到 MO2 的 `plugins` 目录，例如 `E:\Mo2\plugins\DarkTitleBar.py`。
    - 也可以在 MO2 菜单中点击「打开 MO2 插件文件夹」快速定位。
 3. 重启 MO2。
 
