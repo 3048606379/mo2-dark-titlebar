@@ -32,6 +32,10 @@ MO2 默认不向 Windows 请求深色标题栏，所以标题栏由系统绘制�
 - 插件在 MO2 进程内运行，即使 MO2 以管理员权限启动也能生效。
 - 无额外依赖，使用 MO2 自带的 PyQt6 与 `mobase`。
 
+## 贡献者
+
+- [DeepSeek](https://www.deepseek.com/) — AI 模型，参与插件代码编写
+- [OpenCode](https://opencode.ai/) — AI 编程助手，协助开发、调试与发布
 ## 许可证
 
 [GPL-3.0-or-later](LICENSE)
