@@ -36,6 +36,7 @@ MO2 默认不向 Windows 请求深色标题栏，所以标题栏由系统绘制�
 
 - [DeepSeek](https://www.deepseek.com/) — AI 模型，参与插件代码编写
 - [OpenCode](https://opencode.ai/) — AI 编程助手，协助开发、调试与发布
+
 ## 许可证
 
 [GPL-3.0-or-later](LICENSE)
